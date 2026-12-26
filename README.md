@@ -1,7 +1,5 @@
 # SkyPoints Airline Loyalty ETL Pipeline
 
-Data engineering solution for the Incubyte Data Engineer Technical Assessment.
-
 The pipeline ingests daily airline loyalty member profiles and semi-structured redemption data into Snowflake, applies source-contract validation and data quality rules, maintains the latest member state, routes members into country-specific tables, and produces a curated redemption dataset.
 
 ## Architecture
